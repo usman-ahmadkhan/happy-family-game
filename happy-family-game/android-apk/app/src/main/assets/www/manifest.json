@@ -1,0 +1,43 @@
+{
+  "id": "/",
+  "name": "Happy Family — Mama, Baba & 4 Kids",
+  "short_name": "Happy Family",
+  "description": "Cute 2D cartoon Android family life simulator with Mama, Baba, and 4 kids — cook meals, drive to school, visit the zoo, and go on scenic long drives!",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#38bdf8",
+  "theme_color": "#ff6b6b",
+  "prefer_related_applications": false,
+  "categories": ["games", "family", "simulation"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

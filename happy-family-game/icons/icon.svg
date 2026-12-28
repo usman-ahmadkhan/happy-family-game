@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="65%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="412" cy="98" r="46" fill="#fde047"/>
+  <circle cx="412" cy="98" r="36" fill="#facc15"/>
+  <!-- Fluffy cloud -->
+  <g fill="#ffffff" opacity="0.95">
+    <circle cx="105" cy="98" r="28"/>
+    <circle cx="138" cy="88" r="34"/>
+    <circle cx="174" cy="98" r="26"/>
+    <rect x="105" y="96" width="69" height="28" rx="14"/>
+  </g>
+  <!-- Grass hill -->
+  <ellipse cx="256" cy="465" rx="310" ry="130" fill="url(#grass)"/>
+  <!-- Cute House silhouette in back -->
+  <polygon points="156,220 256,142 356,220" fill="#f97316"/>
+  <rect x="176" y="218" width="160" height="115" rx="12" fill="#fffbeb"/>
+  <rect x="234" y="266" width="44" height="67" rx="10" fill="#fb923c"/>
+  <!-- Heart above family -->
+  <path d="M256 122 C256 122 214 96 214 68 C214 52 227 42 240 42 C249 42 256 49 256 56 C256 49 263 42 272 42 C285 42 298 52 298 68 C298 96 256 122 256 122 Z" fill="#ef4444"/>
+  <!-- Baba (left) -->
+  <circle cx="152" cy="272" r="44" fill="#fed7aa" stroke="#7c2d12" stroke-width="5"/>
+  <path d="M112 262 Q152 218 192 262" fill="#1e293b"/>
+  <circle cx="138" cy="272" r="5" fill="#1e293b"/>
+  <circle cx="166" cy="272" r="5" fill="#1e293b"/>
+  <path d="M138 290 Q152 302 166 290" fill="none" stroke="#7c2d12" stroke-width="5" stroke-linecap="round"/>
+  <rect x="116" y="316" width="72" height="70" rx="28" fill="#2563eb"/>
+  <!-- Mama (right) -->
+  <circle cx="360" cy="272" r="44" fill="#fed7aa" stroke="#7c2d12" stroke-width="5"/>
+  <circle cx="360" cy="222" r="20" fill="#451a03"/>
+  <path d="M318 266 Q360 220 402 266" fill="#451a03"/>
+  <circle cx="346" cy="272" r="5" fill="#1e293b"/>
+  <circle cx="374" cy="272" r="5" fill="#1e293b"/>
+  <path d="M346 290 Q360 302 374 290" fill="none" stroke="#7c2d12" stroke-width="5" stroke-linecap="round"/>
+  <rect x="324" y="316" width="72" height="70" rx="28" fill="#ec4899"/>
+  <!-- 4 Cute Kids in front -->
+  <!-- Kid 1 -->
+  <circle cx="166" cy="368" r="29" fill="#fed7aa" stroke="#7c2d12" stroke-width="4"/>
+  <path d="M138 358 Q166 328 194 358" fill="#ef4444"/>
+  <circle cx="157" cy="370" r="3.5" fill="#1e293b"/>
+  <circle cx="175" cy="370" r="3.5" fill="#1e293b"/>
+  <path d="M157 381 Q166 389 175 381" fill="none" stroke="#7c2d12" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="142" y="397" width="48" height="44" rx="18" fill="#ef4444"/>
+  <!-- Kid 2 -->
+  <circle cx="226" cy="374" r="27" fill="#fed7aa" stroke="#7c2d12" stroke-width="4"/>
+  <circle cx="198" cy="362" r="10" fill="#451a03"/>
+  <circle cx="254" cy="362" r="10" fill="#451a03"/>
+  <circle cx="218" cy="376" r="3.5" fill="#1e293b"/>
+  <circle cx="234" cy="376" r="3.5" fill="#1e293b"/>
+  <path d="M218 386 Q226 394 234 386" fill="none" stroke="#7c2d12" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="204" y="401" width="44" height="40" rx="16" fill="#eab308"/>
+  <!-- Kid 3 -->
+  <circle cx="286" cy="378" r="25" fill="#fed7aa" stroke="#7c2d12" stroke-width="4"/>
+  <path d="M262 370 Q286 346 310 370" fill="#292524"/>
+  <circle cx="278" cy="380" r="3.2" fill="#1e293b"/>
+  <circle cx="294" cy="380" r="3.2" fill="#1e293b"/>
+  <path d="M278 389 Q286 396 294 389" fill="none" stroke="#7c2d12" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="266" y="403" width="40" height="38" rx="15" fill="#22c55e"/>
+  <!-- Kid 4 (Toddler) -->
+  <circle cx="342" cy="384" r="23" fill="#fed7aa" stroke="#7c2d12" stroke-width="4"/>
+  <ellipse cx="342" cy="358" rx="13" ry="7" fill="#f43f5e"/>
+  <circle cx="335" cy="386" r="3" fill="#1e293b"/>
+  <circle cx="349" cy="386" r="3" fill="#1e293b"/>
+  <path d="M335 394 Q342 400 349 394" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round"/>
+  <rect x="323" y="407" width="38" height="34" rx="14" fill="#a855f7"/>
+</svg>
