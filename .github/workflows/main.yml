@@ -1,0 +1,60 @@
+name: Build Happy Family Android APK
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Locate app folder and sync game assets
+        id: paths
+        run: |
+          ANDROID_DIR=$(find . -maxdepth 3 -type d -name "android-apk" | head -n 1)
+          if [ -z "$ANDROID_DIR" ]; then
+            echo "ERROR: android-apk folder not found in repository."
+            ls -la
+            exit 1
+          fi
+          APP_ROOT=$(dirname "$ANDROID_DIR")
+          echo "Detected APP_ROOT=$APP_ROOT"
+          echo "Detected ANDROID_DIR=$ANDROID_DIR"
+          echo "android_dir=$ANDROID_DIR" >> "$GITHUB_OUTPUT"
+
+          if [ -f "$APP_ROOT/index.html" ]; then
+            rm -rf "$ANDROID_DIR/app/src/main/assets/www"
+            mkdir -p "$ANDROID_DIR/app/src/main/assets/www"
+            cp "$APP_ROOT/index.html" "$APP_ROOT/manifest.json" "$APP_ROOT/sw.js" "$ANDROID_DIR/app/src/main/assets/www/"
+            cp -r "$APP_ROOT/css" "$APP_ROOT/js" "$APP_ROOT/icons" "$ANDROID_DIR/app/src/main/assets/www/"
+          fi
+
+      - name: Build installable Happy Family APK
+        working-directory: ${{ steps.paths.outputs.android_dir }}
+        run: gradle assembleDebug --no-daemon
+
+      - name: Prepare HappyFamily-Android.apk artifact
+        run: |
+          cp "${{ steps.paths.outputs.android_dir }}/app/build/outputs/apk/debug/app-debug.apk" HappyFamily-Android.apk
+
+      - name: Upload HappyFamily-Android.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: HappyFamily-Android-APK
+          path: HappyFamily-Android.apk
+          retention-days: 30
